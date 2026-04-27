@@ -1,0 +1,20 @@
+# Dependencies
+_reader/node_modules/
+
+# Build output
+_reader/dist/
+
+# Local runtime/debug files
+_reader/*.log
+_reader/.vite/
+_reader/node_modules/.vite/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Reader revision backups are generated locally before Markdown edits.
+_notes/revisions/
